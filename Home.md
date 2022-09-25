@@ -1,1 +1,1 @@
-[brown](https://raw.githubusercontent.com/v4nadium/Brown/master/gazelle.py)
+<img src="https://raw.githubusercontent.com/v4nadium/Brown/master/mugshot.jpg" width"=100px">
